@@ -1,2 +1,8 @@
 [Home](https://github.com/TPP-01/ABV-Bot/wiki)
 * [Commands](https://github.com/TPP-01/ABV-Bot/wiki/Commands)
+  * [MainModule](https://github.com/TPP-01/ABV-Bot/wiki/Commands#mainmodule)
+  * [Admin](https://github.com/TPP-01/ABV-Bot/wiki/Commands#admin)
+  * [Fun](https://github.com/TPP-01/ABV-Bot/wiki/Commands#fun)
+  * [Sound](https://github.com/TPP-01/ABV-Bot/wiki/Commands#sound)
+  * [Translate](https://github.com/TPP-01/ABV-Bot/wiki/Commands#translate)
+  * [BotOwner](https://github.com/TPP-01/ABV-Bot/wiki/Commands#botowner)
