@@ -6,3 +6,5 @@
   * [Sound](https://github.com/TPP-01/ABV-Bot/wiki/Commands#sound)
   * [Translate](https://github.com/TPP-01/ABV-Bot/wiki/Commands#translate)
   * [BotOwner](https://github.com/TPP-01/ABV-Bot/wiki/Commands#botowner)
+* [Removed Commands](https://github.com/TPP-01/ABV-Bot/wiki/Removed-Commands)
+  * [Back Command](https://github.com/TPP-01/ABV-Bot/wiki/Removed-Commands#back-command)
